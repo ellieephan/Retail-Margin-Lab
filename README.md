@@ -4,9 +4,9 @@
 
 [Open the interactive dashboard](https://ellieephan.github.io/Retail-Margin-Lab/) · [Download the Power BI project](PowerBI-Project.zip?raw=true) · [Read the SQL](analysis.sql) · [Inspect DAX](measures.dax)
 
-[![Which discounts still pay? — 2 of 4 categories below break-even](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Retail)
+[![Which discounts still pay? — 2 of 4 categories below break-even](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/)
 
-**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Retail)** · Expand any comparison below to stay on GitHub.
+**[Explore the revenue flow](https://ellieephan.github.io/Retail-Margin-Lab/)** · Expand any comparison below to stay on GitHub.
 
 <details>
 <summary><b>30% off</b> · 2 of 4 categories below break-even</summary>
