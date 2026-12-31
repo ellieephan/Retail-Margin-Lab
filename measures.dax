@@ -1,0 +1,17 @@
+DEFINE
+    MEASURE 'Sales'[Order count] = SUM ( Sales[orders] )
+    MEASURE 'Sales'[Returned units] = SUM ( Sales[returns] )
+    MEASURE 'Sales'[List sales] = SUM ( Sales[gross] )
+    MEASURE 'Sales'[Discounts] = SUM ( Sales[markdown] )
+    MEASURE 'Sales'[Refund amount] = SUM ( Sales[refunds] )
+    MEASURE 'Sales'[Net sales] = SUM ( Sales[net] )
+    MEASURE 'Sales'[Product cost] = SUM ( Sales[cogs] )
+    MEASURE 'Sales'[Logistics cost] = SUM ( Sales[logistics] )
+    MEASURE 'Sales'[Payment fees] = SUM ( Sales[fees] )
+    MEASURE 'Sales'[Total contribution] = SUM ( Sales[contribution] )
+    MEASURE 'Sales'[Margin %] = DIVIDE ( [Total contribution], [Net sales] )
+    MEASURE 'Sales'[Return rate] = DIVIDE ( [Returned units], [Order count] )
+    MEASURE 'Sales'[Contribution per order] = DIVIDE ( [Total contribution], [Order count] )
+    MEASURE 'Sales'[Net order value] = DIVIDE ( [Net sales], [Order count] )
+EVALUATE
+SUMMARIZECOLUMNS ( Sales[category], Sales[discount], "Order volume", [Order count], "Per order", [Contribution per order], "Margin", [Margin %] )
