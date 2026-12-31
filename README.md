@@ -4,6 +4,66 @@
 
 [Open the interactive dashboard](https://ellieephan.github.io/Retail-Margin-Lab/) · [Download the Power BI project](PowerBI-Project.zip?raw=true) · [Read the SQL](analysis.sql) · [Inspect DAX](measures.dax)
 
+[![Which discounts still pay? — 2 of 4 categories below break-even](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Retail)
+
+**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Retail)** · Expand any comparison below to stay on GitHub.
+
+<details>
+<summary><b>30% off</b> · 2 of 4 categories below break-even</summary>
+
+Category | USD per order | Orders | Net sales
+--- | ---: | ---: | ---:
+Ceramics | -5.95 | 1050 | $36,995
+Lighting | -8.39 | 679 | $64,720
+Stationery | 2.69 | 789 | $16,444
+Textiles | 7.16 | 1051 | $48,498
+
+Observed discount groups in 24,000 simulated orders. Customer and product mix can vary between groups.
+
+</details>
+
+<details>
+<summary><b>20% off</b> · 1 of 4 categories below break-even</summary>
+
+Category | USD per order | Orders | Net sales
+--- | ---: | ---: | ---:
+Ceramics | -1.08 | 1605 | $64,329
+Lighting | 5.91 | 1034 | $115,270
+Stationery | 5.76 | 1123 | $26,964
+Textiles | 14.96 | 1480 | $81,621
+
+Observed discount groups in 24,000 simulated orders. Customer and product mix can vary between groups.
+
+</details>
+
+<details>
+<summary><b>10% off</b> · 0 of 4 categories below break-even</summary>
+
+Category | USD per order | Orders | Net sales
+--- | ---: | ---: | ---:
+Ceramics | 4.1 | 2067 | $94,289
+Lighting | 20.77 | 1227 | $157,258
+Stationery | 8.61 | 1417 | $38,082
+Textiles | 21.72 | 1774 | $110,240
+
+Observed discount groups in 24,000 simulated orders. Customer and product mix can vary between groups.
+
+</details>
+
+<details>
+<summary><b>0% off</b> · 0 of 4 categories below break-even</summary>
+
+Category | USD per order | Orders | Net sales
+--- | ---: | ---: | ---:
+Ceramics | 8.88 | 2680 | $135,523
+Lighting | 33.1 | 1673 | $233,972
+Stationery | 11.95 | 1915 | $58,317
+Textiles | 28.8 | 2436 | $169,873
+
+Observed discount groups in 24,000 simulated orders. Customer and product mix can vary between groups.
+
+</details>
+
 ## The decision
 
 Test smaller discounts on lighting and ceramics before rolling out a storewide sale. At 30% off, both categories lost money on the average order, even before marketing and overhead. Textiles retained the most contribution at that discount.
