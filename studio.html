@@ -10,7 +10,7 @@ let i,keys,a,b;
 function start(){
  i=Math.max(0,labels.indexOf(location.hash.slice(1)));keys=Object.keys(views[i]);[a,b]=pal[i].slice(2);
  document.body.className='i'+i;['bg','ink','a','b'].forEach((x,j)=>document.body.style.setProperty('--'+x,pal[i][j]));document.body.style.setProperty('--rule','color-mix(in srgb,var(--ink) 23%,transparent)');
- $('nav').innerHTML=labels.map((n,j)=>'<button aria-pressed="'+(j===i)+'" onclick="location.hash=labels['+j+']">'+n+'</button>').join('');
+ $('nav').innerHTML=labels.map((n,j)=>'<button aria-pressed="'+(j===i)+'" onclick="location.hash=this.textContent">'+n+'</button>').join('');
  $('#tag').textContent='0'+(i+1)+' / 07   ·   '+['Fig & Form • SQL + Power BI • simulated orders','Regork Telecom • random forest','Challenger • O-ring damage','Cincinnati • reported collisions','Europe • eight cities','Live performances • 11 states','Emergency department • 12 months'][i];
  $('h1').textContent=titles[i];$('#repo').href='https://github.com/ellieephan/'+names[i];$('#full').href='https://ellieephan.github.io/'+names[i]+'/';
  $('#by').textContent=['2025 · Observed contribution before marketing and overhead.','Regork Telecom · 1,000 scored accounts.','Neighborhood Safety Group · Dashboard design by Yen (Ellie) Phan.','Neighborhood Safety Group · CPD reports and 2020 statistical neighborhood boundaries.','Original planner by Bailey Beiting, Ellie Phan and Lily Korecky.','Performance log · Excel analytics.','Excel analytics · Aggregated data only.'][i];
@@ -23,7 +23,7 @@ function draw(j){
  $('#big').textContent=val;$('#cap').textContent=cap;$('#note').textContent=note;$('#key').textContent=keys[j];$('#metric').textContent=h[1];$('#unit').textContent='By '+h[0];$('#extra').innerHTML='';
  if(i===0){
  $('#extra').innerHTML='<label>Try a flat discount &nbsp; <strong id="rate"></strong><br><input style="accent-color:currentColor;width:100%" type="range" min="0" max="35" value="'+parseInt(keys[j])+'"></label><div id="estimate" style="margin-bottom:14px"></div>';
- const slide=$('input'),calc=()=>{let d=+slide.value;$('#rate').textContent=d+'%';$('#estimate').innerHTML='<b>$'+Math.round(469109.705775498-15862.321378416345*d).toLocaleString('en-US')+'</b> estimated contribution at fixed volume and return mix.'};slide.oninput=calc;calc();
+ const slide=$('input'),calc=()=>{let d=+slide.value;$('#rate').textContent=d+'%';$('#estimate').innerHTML='<b>'+Math.round(469109.705775498-15862.321378416345*d).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})+'</b> estimated contribution at fixed volume and return mix.'};slide.oninput=calc;calc();
  }
  if(i===4||i===6){
  const colors=[pal[i][0],'#ff916e','#69ccbe','#ffcc62','#c7a9ff'];let total=rows.reduce((v,x)=>v+x[i===4?1:3],0),offset=0;
